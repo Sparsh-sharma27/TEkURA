@@ -1,0 +1,84 @@
+.navbar {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+}
+
+.pay-btn {
+  background: #e91e63;
+  color: #fff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: flex;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 2px solid #eee;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  z-index: 1000;
+  padding: 20px;
+}
+
+.tabs {
+  flex: 1;
+  max-width: 200px;
+  border-right: 1px solid #eee;
+  padding-right: 20px;
+}
+
+.tab {
+  padding: 12px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.tab.active,
+.tab:hover {
+  background: linear-gradient(to bottom, #e6f9f6, #ffe6e6);
+  font-weight: bold;
+}
+
+.tab-content {
+  flex: 3;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.content-grid h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #111;
+}
+
+.content-grid p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}

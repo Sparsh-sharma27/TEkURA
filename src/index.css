@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --container: 1200px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-5 py-3 font-medium shadow-soft transition;
+}
+.btn-primary {
+  @apply bg-primary-600 text-white hover:bg-primary-700;
+}
+.btn-outline {
+  @apply border border-primary-600 text-primary-700 hover:bg-primary-50;
+}
+
+.section {
+  @apply py-16 md:py-24;
+}
+.section-title {
+  @apply text-3xl md:text-4xl font-semibold tracking-tight;
+}
+.section-subtitle {
+  @apply mt-3 text-slate-600 max-w-2xl;
+}
