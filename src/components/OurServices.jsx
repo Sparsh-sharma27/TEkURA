@@ -53,13 +53,12 @@ export default function OurServices() {
         
         {/* Section Title */}
         <h2 className="text-4xl font-bold text-gray-800 mb-4 uppercase">
-          Our Services
+          Smart Solutions for a Digital Future
         </h2>
         
         {/* Section Subtitle */}
         <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-          Empowering businesses with bespoke web design and software solutions. Let us transform your digital presence and streamline your operations.
-        </p>
+        From modern websites to smart e-commerce solutions, we help businesses stand out and simplify digital operations.</p>
 
         {/* Features Grid */}
         <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

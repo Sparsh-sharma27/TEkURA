@@ -5,7 +5,7 @@ export default function AboutHeader() {
    <section
       className="relative h-40 md:h-50 flex items-center justify-center bg-cover bg-center bg-no-repeat"
       style={{
-        backgroundImage: "url('/images/AboutHeaderImage.png')",
+        backgroundImage: "url('/images/AboutUS.png')",
       }}
     >
       {/* Overlay for better text readability */}

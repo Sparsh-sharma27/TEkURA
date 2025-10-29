@@ -13,7 +13,7 @@ const TechStack = () => {
             {/* Image */}
             <div className="flex justify-center">
                 <img
-                    src="/Public/images/TechStack.png" // Use correct path based on your setup
+                    src="/images/TechStack.png" // Use correct path based on your setup
                     alt="Tech Stack Illustration"
                     className="w-full max-w-4xl object-contain"
                 />

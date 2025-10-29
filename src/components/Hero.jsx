@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 const Hero = () => {
   const [formData, setFormData] = useState({
@@ -9,6 +10,8 @@ const Hero = () => {
     budget: "",
     message: "",
   });
+  
+const navigate = useNavigate();
 
   const [status, setStatus] = useState("");
 
@@ -49,7 +52,7 @@ const Hero = () => {
     <section
       className="relative min-h-screen flex items-center justify-center bg-cover bg-center bg-fixed"
       style={{
-        backgroundImage: "url('/Public/images/Header4.png')",
+        backgroundImage: "url('/images/Header4.png')",
       }}
     >
       {/* Dark overlay */}
@@ -63,15 +66,18 @@ const Hero = () => {
           </h1>
           <p className="mt-6 text-lg">
           We help you expand your Business online with our comprehensive Website Services and Ecommerce Solutions.          </p>
-          <button className="mt-6 w-fit bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold shadow-lg">
-            Get Started
-          </button>
+          <button
+  onClick={() => navigate("/contact")}
+  className="mt-6 w-fit bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold shadow-lg"
+>
+  Get Started
+</button>
         </div>
 
         {/* Right contact form */}
         <div className="p-6 rounded-xl shadow-lg">
            <img
-            src="/Public/images/Header5.png"
+            src="/images/Header5.png"
             alt="Web Design Illustration"
             className="w-full h-auto"
           />

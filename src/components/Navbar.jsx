@@ -71,7 +71,7 @@ export default function Navbar() {
           </div>
 
        {/* Digital Services Dropdown */}
-           <div
+           {/* <div
             className="relative"
             onMouseEnter={() => handleMouseEnter('digital')} // <--- Use new function
             onMouseLeave={handleMouseLeave} // <--- Use new function
@@ -84,10 +84,10 @@ export default function Navbar() {
                 <DigitalSolutions />
               </div>
             )}
-          </div>
+          </div> */}
 
-          <NavItem to="/services">Services</NavItem>
-          <NavItem to="/products">Products</NavItem>
+{/*           <NavItem to="/services">Web Solution</NavItem> */}
+{/*           <NavItem to="/products">Products</NavItem> */}
           <NavItem to="/contact">Contact</NavItem>
         </nav>
 
@@ -113,7 +113,7 @@ export default function Navbar() {
           <div className="container py-3 flex flex-col gap-2">
             <NavItem to="/">Home</NavItem>
             <NavItem to="/about">About</NavItem>
-            <NavItem to="/services">Services</NavItem>
+            <NavItem to="/WebSolutions">Web Solutions</NavItem>
             <NavItem to="/products">Products</NavItem>
             <NavItem to="/contact">Contact</NavItem>
             <Link to="/contact" className="btn btn-primary w-full">Get a Quote</Link>

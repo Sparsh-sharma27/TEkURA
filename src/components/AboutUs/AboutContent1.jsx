@@ -39,7 +39,7 @@ export default function AboutContent1() {
         {/* Left Image */}
         <div className="md:w-1/2 flex justify-center md:justify-start mb-8 md:mb-0">
           <img
-            src="/Public/images/OurMission.svg"
+            src="/images/OurMission.svg"
             alt="Web Design Illustration"
             className="w-full max-w-md"
           />
@@ -68,7 +68,7 @@ export default function AboutContent1() {
   {/* Left Image */}
   <div className="flex justify-center">
     <img
-      src="/Public/images/1.webp"
+      src="/images/1.webp"
       alt="Left Illustration"
       className="w-full max-w-md"
     />
@@ -77,7 +77,7 @@ export default function AboutContent1() {
   {/* Right Image */}
   <div className="flex justify-center">
     <img
-      src="/Public/images/2.jpg"
+      src="/images/2.jpg"
       alt="Right Illustration"
       className="w-full max-w-md"
     />

@@ -6,58 +6,58 @@ import "swiper/css/pagination";
 
 const testimonials = [
   {
-    name: "Aarav S.",
-    role: "Founder, RetailCo",
-    quote: "On-time delivery and great communication. Our sales grew 35%.",
-    image: "/images/profiles/aarav.jpg",
+    name: "Sparsh Sharma ",
+    role: "Founder, Talent Research socitey ",
+    quote: "Our website is now fast, mobile-friendly, and easy to use thanks to Tekura.",
+    // image: "/images/profiles/aarav.jpg",
   },
   {
     name: "Neha P.",
     role: "CTO, Finvest",
     quote: "Clean architecture and documentation—hand-off was smooth.",
-    image: "/images/profiles/neha.jpg",
+    // image: "/images/profiles/neha.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
   {
     name: "Rahul K.",
     role: "Ops Head, SwiftLog",
     quote: "Performance improved dramatically; infra costs went down 20%.",
-    image: "/images/profiles/rahul.jpg",
+    // image: "/images/profiles/rahul.jpg",
   },
 ];
 
